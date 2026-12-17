@@ -23,9 +23,9 @@ Would love to contribute to open source world.
 
 ## XKCD of the Day
 
-![Alt XKCD](https://imgs.xkcd.com/comics/joshing.png)
+![Alt XKCD](https://imgs.xkcd.com/comics/self_driving.png)
 
-[Explanation Here](https://www.explainxkcd.com/wiki/index.php/707)
+[Explanation Here](https://www.explainxkcd.com/wiki/index.php/1897)
 
 
 <!-- ## 📣 Random Quote from characters of the Office TV Series (US version)
@@ -39,4 +39,4 @@ _Quote requested from [The Office API](https://officeapi.akashrajpurohit.com/quo
 <br>
 -->
 
-<sub><sup>Last updated: 2026-12-17 06:30:18</sup></sub> 
+<sub><sup>Last updated: 2026-12-18 03:32:33</sup></sub> 
