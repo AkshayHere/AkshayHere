@@ -23,9 +23,9 @@ Would love to contribute to open source world.
 
 ## XKCD of the Day
 
-![Alt XKCD](https://imgs.xkcd.com/comics/win_by_induction.png)
+![Alt XKCD](https://imgs.xkcd.com/comics/frequency/heartbeat.gif)
 
-[Explanation Here](https://www.explainxkcd.com/wiki/index.php/1516)
+[Explanation Here](https://www.explainxkcd.com/wiki/index.php/1331)
 
 
 <!-- ## 📣 Random Quote from characters of the Office TV Series (US version)
@@ -39,4 +39,4 @@ _Quote requested from [The Office API](https://officeapi.akashrajpurohit.com/quo
 <br>
 -->
 
-<sub><sup>Last updated: 2026-12-21 03:06:15</sup></sub> 
+<sub><sup>Last updated: 2026-12-22 06:24:43</sup></sub> 
