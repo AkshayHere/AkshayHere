@@ -23,9 +23,9 @@ Would love to contribute to open source world.
 
 ## XKCD of the Day
 
-![Alt XKCD](https://imgs.xkcd.com/comics/frequency/heartbeat.gif)
+![Alt XKCD](https://imgs.xkcd.com/comics/mispronouncing.png)
 
-[Explanation Here](https://www.explainxkcd.com/wiki/index.php/1331)
+[Explanation Here](https://www.explainxkcd.com/wiki/index.php/148)
 
 
 <!-- ## 📣 Random Quote from characters of the Office TV Series (US version)
@@ -39,4 +39,4 @@ _Quote requested from [The Office API](https://officeapi.akashrajpurohit.com/quo
 <br>
 -->
 
-<sub><sup>Last updated: 2026-12-22 06:24:43</sup></sub> 
+<sub><sup>Last updated: 2026-12-23 04:42:06</sup></sub> 
