@@ -23,9 +23,9 @@ Would love to contribute to open source world.
 
 ## XKCD of the Day
 
-![Alt XKCD](https://imgs.xkcd.com/comics/find_you.jpg)
+![Alt XKCD](https://imgs.xkcd.com/comics/long_light.png)
 
-[Explanation Here](https://www.explainxkcd.com/wiki/index.php/104)
+[Explanation Here](https://www.explainxkcd.com/wiki/index.php/277)
 
 
 <!-- ## 📣 Random Quote from characters of the Office TV Series (US version)
@@ -39,4 +39,4 @@ _Quote requested from [The Office API](https://officeapi.akashrajpurohit.com/quo
 <br>
 -->
 
-<sub><sup>Last updated: 2026-12-24 04:28:16</sup></sub> 
+<sub><sup>Last updated: 2026-12-25 04:28:59</sup></sub> 
